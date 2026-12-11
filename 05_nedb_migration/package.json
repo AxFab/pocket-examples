@@ -1,0 +1,18 @@
+{
+  "name": "nedb-migration",
+  "version": "1.0.0",
+  "description": "Example migration of NeDB / @seald-io/nedb datafiles into a pocket-db database.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && node dist/cli.js",
+    "test": "npm run build && node --test \"dist/tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "@axfab/pocket-db": "^0.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.0"
+  }
+}
